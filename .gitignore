@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Deep learning artifacts
+checkpoints/
+outputs/
+runs/
+wandb/
+mlruns/
+lightning_logs/
+tensorboard/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+
+# Data
+data/raw/
+data/processed/
+data/cache/
+*.npy
+*.npz
+*.h5
+*.hdf5
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
